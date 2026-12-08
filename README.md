@@ -5,7 +5,7 @@
 
 I'm a student at **IIT Madras** in Industrial Mathematics and Scientific Computing. Before this, I studied industrial engineering at IOE Thapathali Campus (Tribhuvan University).
 
-I enjoy math that sits close to real problems — especially optimization, modeling, and probability. I'm still learning, and most of what I do is coursework, small projects, and helping out with math content or community sessions when I can.
+I enjoy math that sits close to real problems especially optimization, modeling, and probability. I'm still learning, and most of what I do is coursework, small projects, and helping out with math content or community sessions when I can.
 
 ```python
 class Prajit:
